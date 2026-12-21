@@ -61,6 +61,18 @@ python <repo>/scripts/train_spm_ext.py --input runs/eu/data/eu_mix.txt \
   --output_dir runs/eu/models/eu_v256k --vocab_size 262144
 ```
 
+**Or from flag's data (closer to the next model).** `build_flag_mix.py` streams the `flag` cycle's
+release files and weights them like `flag`'s training plan (English 54.5%, code 11.9%, math 12.2%,
+EU languages 21.5% in proportion to their budget, measured in characters). `--weights flag,v2` also writes
+a mix at v2's recipe from the same text, as a control. The plan, counts and file list come from
+[OpenEuroLLM/training-data-collection](https://github.com/OpenEuroLLM/training-data-collection)
+(`flag/`) and are copied to `scripts/resources/flag/` by `tools/update_flag_resources.py`:
+
+```bash
+python <repo>/scripts/build_flag_mix.py --out-dir runs/flag_20gb/data --total-gb 20 --dry-run   # the plan only
+python <repo>/scripts/build_flag_mix.py --out-dir runs/flag_20gb/data --total-gb 20 --weights flag,v2 --cm-extra 1.5
+```
+
 `--total-gb` is the corpus size per tuning round (6 GB gave almost the same shares as 20 GB).
 `--eu-extra` (default 2.5) and `--cm-extra` collect more text than the base share, so the loop can raise
 a language's share. The release file list with sizes is `scripts/resources/baby_release_files.json`.
@@ -132,8 +144,10 @@ Add an entry to `configs/languages.json` (key, FLORES+ code, starting share), ru
 
 ```
 bin/            run_vocab_search.sh, prep_language.sh
+tools/          update_flag_resources.py (refresh scripts/resources/flag/ from the data-collection repo)
 scripts/        tune_mix.py (the loop), init_args.py (warm starts), fertility_multi.py (report),
-                build_baby_mix.py (EU mix), prepare_data.py (HPLT text), train_spm_ext.py (training with
+                build_baby_mix.py (EU mix from Prelude data), build_flag_mix.py (EU mix from flag data,
+                flag's or v2's weights), prepare_data.py (HPLT text), train_spm_ext.py (training with
                 pinned characters), truncate_spm.py, eval_lang.py (entries-needed sweep, token counting),
                 langmap.py (language codes, FLORES+), common.py (paths, language registry)
 configs/        languages.json (new-language registry), languages_tok-zh.json (GB10 work-dir layout)

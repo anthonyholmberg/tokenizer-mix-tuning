@@ -1,0 +1,1650 @@
+[
+{
+"path": "agenttrove-0.0/release/data/shard_0000.jsonl.zst",
+"size": 9285902451
+},
+{
+"path": "common-pile-stackv2-0.1/release/documents/shard_0000.jsonl.zst",
+"size": 122253557384
+},
+{
+"path": "common-pile-stackv2-0.1/release/documents/shard_0001.jsonl.zst",
+"size": 31929022377
+},
+{
+"path": "common-pile-stackv2-0.1/release/documents/shard_0002.jsonl.zst",
+"size": 30005430988
+},
+{
+"path": "common-pile-stackv2-0.1/release/documents/shard_0003.jsonl.zst",
+"size": 23953762194
+},
+{
+"path": "common-pile-stackv2-0.1/release/documents/shard_0004.jsonl.zst",
+"size": 30212618429
+},
+{
+"path": "common-pile-stackv2-0.1/release/documents/shard_0005.jsonl.zst",
+"size": 32913688017
+},
+{
+"path": "common-pile-stackv2-0.1/release/documents/shard_0006.jsonl.zst",
+"size": 29307396943
+},
+{
+"path": "common-pile-stackv2-0.1/release/documents/shard_0007.jsonl.zst",
+"size": 8492091719
+},
+{
+"path": "common-pile-stackv2-edu-0.1/release/documents/shard_0000.jsonl.zst",
+"size": 88991224723
+},
+{
+"path": "dclm-1.0/release/01_0_0000.jsonl.zst",
+"size": 72058272402
+},
+{
+"path": "dclm-1.0/release/01_1_0000.jsonl.zst",
+"size": 72027695850
+},
+{
+"path": "dclm-1.0/release/01_2_0000.jsonl.zst",
+"size": 72018313328
+},
+{
+"path": "dclm-1.0/release/01_3_0000.jsonl.zst",
+"size": 72041521875
+},
+{
+"path": "dclm-1.0/release/01_4_0000.jsonl.zst",
+"size": 72064391271
+},
+{
+"path": "dclm-1.0/release/01_5_0000.jsonl.zst",
+"size": 72054572498
+},
+{
+"path": "dclm-1.0/release/01_6_0000.jsonl.zst",
+"size": 72039803139
+},
+{
+"path": "dclm-1.0/release/01_7_0000.jsonl.zst",
+"size": 72032885959
+},
+{
+"path": "dclm-1.0/release/01_8_0000.jsonl.zst",
+"size": 72047293679
+},
+{
+"path": "dclm-1.0/release/01_9_0000.jsonl.zst",
+"size": 72032569065
+},
+{
+"path": "dclm-1.0/release/02_0_0000.jsonl.zst",
+"size": 72039742176
+},
+{
+"path": "dclm-1.0/release/02_1_0000.jsonl.zst",
+"size": 72105860676
+},
+{
+"path": "dclm-1.0/release/02_2_0000.jsonl.zst",
+"size": 72055708094
+},
+{
+"path": "dclm-1.0/release/02_3_0000.jsonl.zst",
+"size": 72029607355
+},
+{
+"path": "dclm-1.0/release/02_4_0000.jsonl.zst",
+"size": 72067366380
+},
+{
+"path": "dclm-1.0/release/02_5_0000.jsonl.zst",
+"size": 72055539170
+},
+{
+"path": "dclm-1.0/release/02_6_0000.jsonl.zst",
+"size": 72074379431
+},
+{
+"path": "dclm-1.0/release/02_7_0000.jsonl.zst",
+"size": 72076113859
+},
+{
+"path": "dclm-1.0/release/02_8_0000.jsonl.zst",
+"size": 72061962173
+},
+{
+"path": "dclm-1.0/release/02_9_0000.jsonl.zst",
+"size": 72013147821
+},
+{
+"path": "dclm-1.0/release/03_0_0000.jsonl.zst",
+"size": 72033499283
+},
+{
+"path": "dclm-1.0/release/03_1_0000.jsonl.zst",
+"size": 47718663673
+},
+{
+"path": "dclm-1.0/release/03_2_0000.jsonl.zst",
+"size": 72095884930
+},
+{
+"path": "dclm-1.0/release/03_3_0000.jsonl.zst",
+"size": 72069539538
+},
+{
+"path": "dclm-1.0/release/03_4_0000.jsonl.zst",
+"size": 72060698397
+},
+{
+"path": "dclm-1.0/release/03_5_0000.jsonl.zst",
+"size": 72054233816
+},
+{
+"path": "dclm-1.0/release/03_6_0000.jsonl.zst",
+"size": 72088075079
+},
+{
+"path": "dclm-1.0/release/03_7_0000.jsonl.zst",
+"size": 72117420903
+},
+{
+"path": "dclm-1.0/release/03_8_0000.jsonl.zst",
+"size": 72136394918
+},
+{
+"path": "dclm-1.0/release/03_9_0000.jsonl.zst",
+"size": 72041213205
+},
+{
+"path": "dclm-1.0/release/04_0_0000.jsonl.zst",
+"size": 72070675469
+},
+{
+"path": "dclm-1.0/release/04_1_0000.jsonl.zst",
+"size": 72117150479
+},
+{
+"path": "dclm-1.0/release/04_2_0000.jsonl.zst",
+"size": 72170129694
+},
+{
+"path": "dclm-1.0/release/04_3_0000.jsonl.zst",
+"size": 72070830382
+},
+{
+"path": "dclm-1.0/release/04_4_0000.jsonl.zst",
+"size": 72098223278
+},
+{
+"path": "dclm-1.0/release/04_5_0000.jsonl.zst",
+"size": 72141415250
+},
+{
+"path": "dclm-1.0/release/04_6_0000.jsonl.zst",
+"size": 72128309186
+},
+{
+"path": "dclm-1.0/release/04_7_0000.jsonl.zst",
+"size": 72154946559
+},
+{
+"path": "dclm-1.0/release/04_8_0000.jsonl.zst",
+"size": 72103909354
+},
+{
+"path": "dclm-1.0/release/04_9_0000.jsonl.zst",
+"size": 72094332167
+},
+{
+"path": "dclm-1.0/release/05_0_0000.jsonl.zst",
+"size": 72144357223
+},
+{
+"path": "dclm-1.0/release/05_1_0000.jsonl.zst",
+"size": 72162406156
+},
+{
+"path": "dclm-1.0/release/05_2_0000.jsonl.zst",
+"size": 72166246338
+},
+{
+"path": "dclm-1.0/release/05_3_0000.jsonl.zst",
+"size": 72112936903
+},
+{
+"path": "dclm-1.0/release/05_4_0000.jsonl.zst",
+"size": 72136067291
+},
+{
+"path": "dclm-1.0/release/05_5_0000.jsonl.zst",
+"size": 72147472111
+},
+{
+"path": "dclm-1.0/release/05_6_0000.jsonl.zst",
+"size": 72120084316
+},
+{
+"path": "dclm-1.0/release/05_7_0000.jsonl.zst",
+"size": 72141077029
+},
+{
+"path": "dclm-1.0/release/05_8_0000.jsonl.zst",
+"size": 72197577887
+},
+{
+"path": "dclm-1.0/release/05_9_0000.jsonl.zst",
+"size": 72158056263
+},
+{
+"path": "dclm-1.0/release/06_0_0000.jsonl.zst",
+"size": 72057280529
+},
+{
+"path": "dclm-1.0/release/06_1_0000.jsonl.zst",
+"size": 72102165306
+},
+{
+"path": "dclm-1.0/release/06_2_0000.jsonl.zst",
+"size": 72104447197
+},
+{
+"path": "dclm-1.0/release/06_3_0000.jsonl.zst",
+"size": 72084416105
+},
+{
+"path": "dclm-1.0/release/06_4_0000.jsonl.zst",
+"size": 72076980729
+},
+{
+"path": "dclm-1.0/release/06_5_0000.jsonl.zst",
+"size": 72057169389
+},
+{
+"path": "dclm-1.0/release/06_6_0000.jsonl.zst",
+"size": 72110964087
+},
+{
+"path": "dclm-1.0/release/06_7_0000.jsonl.zst",
+"size": 72106493040
+},
+{
+"path": "dclm-1.0/release/06_8_0000.jsonl.zst",
+"size": 72068578174
+},
+{
+"path": "dclm-1.0/release/06_9_0000.jsonl.zst",
+"size": 72107984632
+},
+{
+"path": "dclm-1.0/release/07_0_0000.jsonl.zst",
+"size": 72090938436
+},
+{
+"path": "dclm-1.0/release/07_1_0000.jsonl.zst",
+"size": 72130011050
+},
+{
+"path": "dclm-1.0/release/07_2_0000.jsonl.zst",
+"size": 72098502169
+},
+{
+"path": "dclm-1.0/release/07_3_0000.jsonl.zst",
+"size": 72101068107
+},
+{
+"path": "dclm-1.0/release/07_4_0000.jsonl.zst",
+"size": 72090062212
+},
+{
+"path": "dclm-1.0/release/07_5_0000.jsonl.zst",
+"size": 72128775390
+},
+{
+"path": "dclm-1.0/release/07_6_0000.jsonl.zst",
+"size": 72101782907
+},
+{
+"path": "dclm-1.0/release/07_7_0000.jsonl.zst",
+"size": 72068539902
+},
+{
+"path": "dclm-1.0/release/07_8_0000.jsonl.zst",
+"size": 72120741827
+},
+{
+"path": "dclm-1.0/release/07_9_0000.jsonl.zst",
+"size": 72105475461
+},
+{
+"path": "dclm-1.0/release/08_0_0000.jsonl.zst",
+"size": 72197401304
+},
+{
+"path": "dclm-1.0/release/08_1_0000.jsonl.zst",
+"size": 72146451432
+},
+{
+"path": "dclm-1.0/release/08_2_0000.jsonl.zst",
+"size": 72154739757
+},
+{
+"path": "dclm-1.0/release/08_3_0000.jsonl.zst",
+"size": 72149380619
+},
+{
+"path": "dclm-1.0/release/08_4_0000.jsonl.zst",
+"size": 72159154140
+},
+{
+"path": "dclm-1.0/release/08_5_0000.jsonl.zst",
+"size": 72153006680
+},
+{
+"path": "dclm-1.0/release/08_6_0000.jsonl.zst",
+"size": 72144459676
+},
+{
+"path": "dclm-1.0/release/08_7_0000.jsonl.zst",
+"size": 72174019480
+},
+{
+"path": "dclm-1.0/release/08_8_0000.jsonl.zst",
+"size": 72132184614
+},
+{
+"path": "dclm-1.0/release/08_9_0000.jsonl.zst",
+"size": 72165199619
+},
+{
+"path": "dclm-1.0/release/09_0_0000.jsonl.zst",
+"size": 71950698547
+},
+{
+"path": "dclm-1.0/release/09_1_0000.jsonl.zst",
+"size": 72003127808
+},
+{
+"path": "dclm-1.0/release/09_2_0000.jsonl.zst",
+"size": 71958447519
+},
+{
+"path": "dclm-1.0/release/09_3_0000.jsonl.zst",
+"size": 71980316090
+},
+{
+"path": "dclm-1.0/release/09_4_0000.jsonl.zst",
+"size": 72014541522
+},
+{
+"path": "dclm-1.0/release/09_5_0000.jsonl.zst",
+"size": 72011367188
+},
+{
+"path": "dclm-1.0/release/09_6_0000.jsonl.zst",
+"size": 71954162249
+},
+{
+"path": "dclm-1.0/release/09_7_0000.jsonl.zst",
+"size": 71977401131
+},
+{
+"path": "dclm-1.0/release/09_8_0000.jsonl.zst",
+"size": 71977427096
+},
+{
+"path": "dclm-1.0/release/09_9_0000.jsonl.zst",
+"size": 71969385977
+},
+{
+"path": "dclm-1.0/release/10_0_0000.jsonl.zst",
+"size": 72007345593
+},
+{
+"path": "dclm-1.0/release/10_1_0000.jsonl.zst",
+"size": 71975208056
+},
+{
+"path": "dclm-1.0/release/10_2_0000.jsonl.zst",
+"size": 71964244513
+},
+{
+"path": "dclm-1.0/release/10_3_0000.jsonl.zst",
+"size": 72005396275
+},
+{
+"path": "dclm-1.0/release/10_4_0000.jsonl.zst",
+"size": 71988607012
+},
+{
+"path": "dclm-1.0/release/10_5_0000.jsonl.zst",
+"size": 72001343744
+},
+{
+"path": "dclm-1.0/release/10_6_0000.jsonl.zst",
+"size": 72025688532
+},
+{
+"path": "dclm-1.0/release/10_7_0000.jsonl.zst",
+"size": 72036525426
+},
+{
+"path": "dclm-1.0/release/10_8_0000.jsonl.zst",
+"size": 71989280272
+},
+{
+"path": "dclm-1.0/release/10_9_0000.jsonl.zst",
+"size": 71974507798
+},
+{
+"path": "dochplt-3.1/release/bos_Latn-eng_Latn/shard_0000.jsonl.zst",
+"size": 398897523
+},
+{
+"path": "dochplt-3.1/release/bul_Cyrl-eng_Latn/shard_0000.jsonl.zst",
+"size": 96337200
+},
+{
+"path": "dochplt-3.1/release/cat_Latn-eng_Latn/shard_0000.jsonl.zst",
+"size": 78082932
+},
+{
+"path": "dochplt-3.1/release/ces_Latn-eng_Latn/shard_0000.jsonl.zst",
+"size": 152269423
+},
+{
+"path": "dochplt-3.1/release/dan_Latn-eng_Latn/shard_0000.jsonl.zst",
+"size": 933603169
+},
+{
+"path": "dochplt-3.1/release/ell_Grek-eng_Latn/shard_0000.jsonl.zst",
+"size": 58182187
+},
+{
+"path": "dochplt-3.1/release/eng_Latn-est_Latn/shard_0000.jsonl.zst",
+"size": 499182148
+},
+{
+"path": "dochplt-3.1/release/eng_Latn-eus_Latn/shard_0000.jsonl.zst",
+"size": 215433002
+},
+{
+"path": "dochplt-3.1/release/eng_Latn-fin_Latn/shard_0000.jsonl.zst",
+"size": 2284394986
+},
+{
+"path": "dochplt-3.1/release/eng_Latn-gle_Latn/shard_0000.jsonl.zst",
+"size": 149222565
+},
+{
+"path": "dochplt-3.1/release/eng_Latn-glg_Latn/shard_0000.jsonl.zst",
+"size": 201522109
+},
+{
+"path": "dochplt-3.1/release/eng_Latn-hrv_Latn/shard_0000.jsonl.zst",
+"size": 678508555
+},
+{
+"path": "dochplt-3.1/release/eng_Latn-hun_Latn/shard_0000.jsonl.zst",
+"size": 3131490199
+},
+{
+"path": "dochplt-3.1/release/eng_Latn-isl_Latn/shard_0000.jsonl.zst",
+"size": 228926694
+},
+{
+"path": "dochplt-3.1/release/eng_Latn-lav_Latn/shard_0000.jsonl.zst",
+"size": 351135316
+},
+{
+"path": "dochplt-3.1/release/eng_Latn-lit_Latn/shard_0000.jsonl.zst",
+"size": 498641314
+},
+{
+"path": "dochplt-3.1/release/eng_Latn-mkd_Cyrl/shard_0000.jsonl.zst",
+"size": 305549167
+},
+{
+"path": "dochplt-3.1/release/eng_Latn-mlt_Latn/shard_0000.jsonl.zst",
+"size": 100867177
+},
+{
+"path": "dochplt-3.1/release/eng_Latn-nno_Latn/shard_0000.jsonl.zst",
+"size": 22912811
+},
+{
+"path": "dochplt-3.1/release/eng_Latn-nob_Latn/shard_0000.jsonl.zst",
+"size": 1061440400
+},
+{
+"path": "dochplt-3.1/release/eng_Latn-ron_Latn/shard_0000.jsonl.zst",
+"size": 3461701789
+},
+{
+"path": "dochplt-3.1/release/eng_Latn-slk_Latn/shard_0000.jsonl.zst",
+"size": 911274834
+},
+{
+"path": "dochplt-3.1/release/eng_Latn-slv_Latn/shard_0000.jsonl.zst",
+"size": 548531933
+},
+{
+"path": "dochplt-3.1/release/eng_Latn-sqi_Latn/shard_0000.jsonl.zst",
+"size": 308493300
+},
+{
+"path": "dochplt-3.1/release/eng_Latn-srp_Cyrl/shard_0000.jsonl.zst",
+"size": 540334396
+},
+{
+"path": "dochplt-3.1/release/eng_Latn-tur_Latn/shard_0000.jsonl.zst",
+"size": 2991602527
+},
+{
+"path": "dochplt-3.1/release/eng_Latn-ukr_Cyrl/shard_0000.jsonl.zst",
+"size": 26490353
+},
+{
+"path": "dolmino-mix-100b-1125/release/ingredient2-code-meta-reasoning/shard_0000.jsonl.zst",
+"size": 494589529
+},
+{
+"path": "dolmino-mix-100b-1125/release/ingredient2-cranecode/shard_0000.jsonl.zst",
+"size": 18033404922
+},
+{
+"path": "dolmino-mix-100b-1125/release/ingredient2-cranemath/shard_0000.jsonl.zst",
+"size": 16988472973
+},
+{
+"path": "dolmino-mix-100b-1125/release/ingredient2-dolmino-math/shard_0000.jsonl.zst",
+"size": 10987201467
+},
+{
+"path": "dolmino-mix-100b-1125/release/ingredient2-megamatt/shard_0000.jsonl.zst",
+"size": 9333217490
+},
+{
+"path": "dolmino-mix-100b-1125/release/ingredient2-omr-rewrite-fullthoughts/shard_0000.jsonl.zst",
+"size": 2628279077
+},
+{
+"path": "dolmino-mix-100b-1125/release/ingredient2-program_verifiable/shard_0000.jsonl.zst",
+"size": 112711572
+},
+{
+"path": "dolmino-mix-100b-1125/release/ingredient2-stack_edu-fim/shard_0000.jsonl.zst",
+"size": 13044771918
+},
+{
+"path": "dolmino-mix-100b-1125/release/ingredient2-tinymath-mind/shard_0000.jsonl.zst",
+"size": 1086314870
+},
+{
+"path": "finemath-0.0.0/release/finemath-3plus/shard_0000.jsonl.zst",
+"size": 44186150815
+},
+{
+"path": "fineopus-filtered-0.4/release/eng_Latn-als_Latn/shard_0000.jsonl.zst",
+"size": 765489097
+},
+{
+"path": "fineopus-filtered-0.4/release/eng_Latn-bul_Cyrl/shard_0000.jsonl.zst",
+"size": 3222958
+},
+{
+"path": "fineopus-filtered-0.4/release/eng_Latn-cat_Latn/shard_0000.jsonl.zst",
+"size": 9175061
+},
+{
+"path": "fineopus-filtered-0.4/release/eng_Latn-ces_Latn/shard_0000.jsonl.zst",
+"size": 11194119
+},
+{
+"path": "fineopus-filtered-0.4/release/eng_Latn-dan_Latn/shard_0000.jsonl.zst",
+"size": 78360365
+},
+{
+"path": "fineopus-filtered-0.4/release/eng_Latn-deu_Latn/shard_0000.jsonl.zst",
+"size": 428728181
+},
+{
+"path": "fineopus-filtered-0.4/release/eng_Latn-ekk_Latn/shard_0000.jsonl.zst",
+"size": 1127565188
+},
+{
+"path": "fineopus-filtered-0.4/release/eng_Latn-ell_Grek/shard_0000.jsonl.zst",
+"size": 5515042
+},
+{
+"path": "fineopus-filtered-0.4/release/eng_Latn-est_Latn/shard_0000.jsonl.zst",
+"size": 64666353
+},
+{
+"path": "fineopus-filtered-0.4/release/eng_Latn-eus_Latn/shard_0000.jsonl.zst",
+"size": 514315548
+},
+{
+"path": "fineopus-filtered-0.4/release/eng_Latn-fin_Latn/shard_0000.jsonl.zst",
+"size": 2856750494
+},
+{
+"path": "fineopus-filtered-0.4/release/eng_Latn-fra_Latn/shard_0000.jsonl.zst",
+"size": 45113268955
+},
+{
+"path": "fineopus-filtered-0.4/release/eng_Latn-gle_Latn/shard_0000.jsonl.zst",
+"size": 352113402
+},
+{
+"path": "fineopus-filtered-0.4/release/eng_Latn-glg_Latn/shard_0000.jsonl.zst",
+"size": 569012510
+},
+{
+"path": "fineopus-filtered-0.4/release/eng_Latn-hrv_Latn/shard_0000.jsonl.zst",
+"size": 1711443748
+},
+{
+"path": "fineopus-filtered-0.4/release/eng_Latn-hun_Latn/shard_0000.jsonl.zst",
+"size": 5052947095
+},
+{
+"path": "fineopus-filtered-0.4/release/eng_Latn-isl_Latn/shard_0000.jsonl.zst",
+"size": 587224525
+},
+{
+"path": "fineopus-filtered-0.4/release/eng_Latn-ita_Latn/shard_0000.jsonl.zst",
+"size": 16752096911
+},
+{
+"path": "fineopus-filtered-0.4/release/eng_Latn-lav_Latn/shard_0000.jsonl.zst",
+"size": 16531675
+},
+{
+"path": "fineopus-filtered-0.4/release/eng_Latn-lit_Latn/shard_0000.jsonl.zst",
+"size": 1072356830
+},
+{
+"path": "fineopus-filtered-0.4/release/eng_Latn-ltg_Latn/shard_0000.jsonl.zst",
+"size": 6529162
+},
+{
+"path": "fineopus-filtered-0.4/release/eng_Latn-lvs_Latn/shard_0000.jsonl.zst",
+"size": 681255531
+},
+{
+"path": "fineopus-filtered-0.4/release/eng_Latn-mkd_Cyrl/shard_0000.jsonl.zst",
+"size": 718479259
+},
+{
+"path": "fineopus-filtered-0.4/release/eng_Latn-mlt_Latn/shard_0000.jsonl.zst",
+"size": 361464609
+},
+{
+"path": "fineopus-filtered-0.4/release/eng_Latn-nld_Latn/shard_0000.jsonl.zst",
+"size": 8644850124
+},
+{
+"path": "fineopus-filtered-0.4/release/eng_Latn-nno_Latn/shard_0000.jsonl.zst",
+"size": 166984822
+},
+{
+"path": "fineopus-filtered-0.4/release/eng_Latn-nob_Latn/shard_0000.jsonl.zst",
+"size": 2244737054
+},
+{
+"path": "fineopus-filtered-0.4/release/eng_Latn-pol_Latn/shard_0000.jsonl.zst",
+"size": 12092159123
+},
+{
+"path": "fineopus-filtered-0.4/release/eng_Latn-por_Latn/shard_0000.jsonl.zst",
+"size": 18201668290
+},
+{
+"path": "fineopus-filtered-0.4/release/eng_Latn-ron_Latn/shard_0000.jsonl.zst",
+"size": 4644957874
+},
+{
+"path": "fineopus-filtered-0.4/release/eng_Latn-slk_Latn/shard_0000.jsonl.zst",
+"size": 2392670382
+},
+{
+"path": "fineopus-filtered-0.4/release/eng_Latn-slv_Latn/shard_0000.jsonl.zst",
+"size": 1443925256
+},
+{
+"path": "fineopus-filtered-0.4/release/eng_Latn-spa_Latn/shard_0000.jsonl.zst",
+"size": 52969175603
+},
+{
+"path": "fineopus-filtered-0.4/release/eng_Latn-srp_Cyrl/shard_0000.jsonl.zst",
+"size": 512621308
+},
+{
+"path": "fineopus-filtered-0.4/release/eng_Latn-srp_Latn/shard_0000.jsonl.zst",
+"size": 900353175
+},
+{
+"path": "fineopus-filtered-0.4/release/eng_Latn-swe_Latn/shard_0000.jsonl.zst",
+"size": 5057892331
+},
+{
+"path": "fineopus-filtered-0.4/release/eng_Latn-tur_Latn/shard_0000.jsonl.zst",
+"size": 7254773294
+},
+{
+"path": "fineopus-filtered-0.4/release/eng_Latn-ukr_Cyrl/shard_0000.jsonl.zst",
+"size": 5398491493
+},
+{
+"path": "finepdfs-1.0.0/release/als_Latn/shard_0000.jsonl.zst",
+"size": 1890828468
+},
+{
+"path": "finepdfs-1.0.0/release/bos_Latn/shard_0000.jsonl.zst",
+"size": 6237641389
+},
+{
+"path": "finepdfs-1.0.0/release/bul_Cyrl/shard_0000.jsonl.zst",
+"size": 9715450660
+},
+{
+"path": "finepdfs-1.0.0/release/cat_Latn/shard_0000.jsonl.zst",
+"size": 11672449423
+},
+{
+"path": "finepdfs-1.0.0/release/ces_Latn/shard_0000.jsonl.zst",
+"size": 33087288188
+},
+{
+"path": "finepdfs-1.0.0/release/dan_Latn/shard_0000.jsonl.zst",
+"size": 13564042216
+},
+{
+"path": "finepdfs-1.0.0/release/deu_Latn/shard_0000.jsonl.zst",
+"size": 128290646173
+},
+{
+"path": "finepdfs-1.0.0/release/deu_Latn/shard_0001.jsonl.zst",
+"size": 70802487352
+},
+{
+"path": "finepdfs-1.0.0/release/ekk_Latn/shard_0000.jsonl.zst",
+"size": 3147020612
+},
+{
+"path": "finepdfs-1.0.0/release/ell_Grek/shard_0000.jsonl.zst",
+"size": 17162602496
+},
+{
+"path": "finepdfs-1.0.0/release/eng_Latn/shard_0000.jsonl.zst",
+"size": 129091401672
+},
+{
+"path": "finepdfs-1.0.0/release/eng_Latn/shard_0001.jsonl.zst",
+"size": 128142533488
+},
+{
+"path": "finepdfs-1.0.0/release/eng_Latn/shard_0002.jsonl.zst",
+"size": 128627031935
+},
+{
+"path": "finepdfs-1.0.0/release/eng_Latn/shard_0003.jsonl.zst",
+"size": 128938246012
+},
+{
+"path": "finepdfs-1.0.0/release/eng_Latn/shard_0004.jsonl.zst",
+"size": 128672587500
+},
+{
+"path": "finepdfs-1.0.0/release/eng_Latn/shard_0005.jsonl.zst",
+"size": 123281385109
+},
+{
+"path": "finepdfs-1.0.0/release/eng_Latn/shard_0006.jsonl.zst",
+"size": 120963147529
+},
+{
+"path": "finepdfs-1.0.0/release/eng_Latn/shard_0007.jsonl.zst",
+"size": 116206257643
+},
+{
+"path": "finepdfs-1.0.0/release/eng_Latn/shard_0008.jsonl.zst",
+"size": 115976355130
+},
+{
+"path": "finepdfs-1.0.0/release/eng_Latn/shard_0009.jsonl.zst",
+"size": 116881677242
+},
+{
+"path": "finepdfs-1.0.0/release/eng_Latn/shard_0010.jsonl.zst",
+"size": 114958703883
+},
+{
+"path": "finepdfs-1.0.0/release/eng_Latn/shard_0011.jsonl.zst",
+"size": 116550471205
+},
+{
+"path": "finepdfs-1.0.0/release/eng_Latn/shard_0012.jsonl.zst",
+"size": 100610187852
+},
+{
+"path": "finepdfs-1.0.0/release/eus_Latn/shard_0000.jsonl.zst",
+"size": 2887565978
+},
+{
+"path": "finepdfs-1.0.0/release/fin_Latn/shard_0000.jsonl.zst",
+"size": 14749273089
+},
+{
+"path": "finepdfs-1.0.0/release/fra_Latn/shard_0000.jsonl.zst",
+"size": 108433378813
+},
+{
+"path": "finepdfs-1.0.0/release/fra_Latn/shard_0001.jsonl.zst",
+"size": 71434055159
+},
+{
+"path": "finepdfs-1.0.0/release/gle_Latn/shard_0000.jsonl.zst",
+"size": 317145833
+},
+{
+"path": "finepdfs-1.0.0/release/glg_Latn/shard_0000.jsonl.zst",
+"size": 1691132268
+},
+{
+"path": "finepdfs-1.0.0/release/hrv_Latn/shard_0000.jsonl.zst",
+"size": 10193596432
+},
+{
+"path": "finepdfs-1.0.0/release/hun_Latn/shard_0000.jsonl.zst",
+"size": 31685321239
+},
+{
+"path": "finepdfs-1.0.0/release/isl_Latn/shard_0000.jsonl.zst",
+"size": 3374649186
+},
+{
+"path": "finepdfs-1.0.0/release/ita_Latn/shard_0000.jsonl.zst",
+"size": 102064895237
+},
+{
+"path": "finepdfs-1.0.0/release/lit_Latn/shard_0000.jsonl.zst",
+"size": 5660689735
+},
+{
+"path": "finepdfs-1.0.0/release/lvs_Latn/shard_0000.jsonl.zst",
+"size": 3213739507
+},
+{
+"path": "finepdfs-1.0.0/release/mkd_Cyrl/shard_0000.jsonl.zst",
+"size": 1857307986
+},
+{
+"path": "finepdfs-1.0.0/release/mlt_Latn/shard_0000.jsonl.zst",
+"size": 742847124
+},
+{
+"path": "finepdfs-1.0.0/release/nld_Latn/shard_0000.jsonl.zst",
+"size": 50344184189
+},
+{
+"path": "finepdfs-1.0.0/release/nno_Latn/shard_0000.jsonl.zst",
+"size": 400441920
+},
+{
+"path": "finepdfs-1.0.0/release/nob_Latn/shard_0000.jsonl.zst",
+"size": 11757099949
+},
+{
+"path": "finepdfs-1.0.0/release/pol_Latn/shard_0000.jsonl.zst",
+"size": 49853091427
+},
+{
+"path": "finepdfs-1.0.0/release/por_Latn/shard_0000.jsonl.zst",
+"size": 89458115781
+},
+{
+"path": "finepdfs-1.0.0/release/ron_Latn/shard_0000.jsonl.zst",
+"size": 20428515071
+},
+{
+"path": "finepdfs-1.0.0/release/slk_Latn/shard_0000.jsonl.zst",
+"size": 10967413743
+},
+{
+"path": "finepdfs-1.0.0/release/slv_Latn/shard_0000.jsonl.zst",
+"size": 7446615614
+},
+{
+"path": "finepdfs-1.0.0/release/spa_Latn/shard_0000.jsonl.zst",
+"size": 109938320132
+},
+{
+"path": "finepdfs-1.0.0/release/spa_Latn/shard_0001.jsonl.zst",
+"size": 108124335665
+},
+{
+"path": "finepdfs-1.0.0/release/spa_Latn/shard_0002.jsonl.zst",
+"size": 9792645857
+},
+{
+"path": "finepdfs-1.0.0/release/srp_Cyrl/shard_0000.jsonl.zst",
+"size": 10707417045
+},
+{
+"path": "finepdfs-1.0.0/release/swe_Latn/shard_0000.jsonl.zst",
+"size": 25354363490
+},
+{
+"path": "finepdfs-1.0.0/release/tur_Latn/shard_0000.jsonl.zst",
+"size": 16835200564
+},
+{
+"path": "finepdfs-1.0.0/release/ukr_Cyrl/shard_0000.jsonl.zst",
+"size": 32775573624
+},
+{
+"path": "finepdfs-edu-1.0.0/release/als_Latn/shard_0000.jsonl.zst",
+"size": 419151273
+},
+{
+"path": "finepdfs-edu-1.0.0/release/bos_Latn/shard_0000.jsonl.zst",
+"size": 1284560044
+},
+{
+"path": "finepdfs-edu-1.0.0/release/bul_Cyrl/shard_0000.jsonl.zst",
+"size": 1859402773
+},
+{
+"path": "finepdfs-edu-1.0.0/release/cat_Latn/shard_0000.jsonl.zst",
+"size": 1415894923
+},
+{
+"path": "finepdfs-edu-1.0.0/release/ces_Latn/shard_0000.jsonl.zst",
+"size": 6216303081
+},
+{
+"path": "finepdfs-edu-1.0.0/release/dan_Latn/shard_0000.jsonl.zst",
+"size": 2196490333
+},
+{
+"path": "finepdfs-edu-1.0.0/release/deu_Latn/shard_0000.jsonl.zst",
+"size": 25795506205
+},
+{
+"path": "finepdfs-edu-1.0.0/release/ekk_Latn/shard_0000.jsonl.zst",
+"size": 489342238
+},
+{
+"path": "finepdfs-edu-1.0.0/release/ell_Grek/shard_0000.jsonl.zst",
+"size": 2775490620
+},
+{
+"path": "finepdfs-edu-1.0.0/release/eng_Latn/shard_0000.jsonl.zst",
+"size": 130385436742
+},
+{
+"path": "finepdfs-edu-1.0.0/release/eng_Latn/shard_0001.jsonl.zst",
+"size": 55451480017
+},
+{
+"path": "finepdfs-edu-1.0.0/release/eus_Latn/shard_0000.jsonl.zst",
+"size": 364342706
+},
+{
+"path": "finepdfs-edu-1.0.0/release/fin_Latn/shard_0000.jsonl.zst",
+"size": 2436744669
+},
+{
+"path": "finepdfs-edu-1.0.0/release/fra_Latn/shard_0000.jsonl.zst",
+"size": 21935830491
+},
+{
+"path": "finepdfs-edu-1.0.0/release/glg_Latn/shard_0000.jsonl.zst",
+"size": 259238364
+},
+{
+"path": "finepdfs-edu-1.0.0/release/hrv_Latn/shard_0000.jsonl.zst",
+"size": 2072257780
+},
+{
+"path": "finepdfs-edu-1.0.0/release/hun_Latn/shard_0000.jsonl.zst",
+"size": 6060381212
+},
+{
+"path": "finepdfs-edu-1.0.0/release/isl_Latn/shard_0000.jsonl.zst",
+"size": 305098852
+},
+{
+"path": "finepdfs-edu-1.0.0/release/ita_Latn/shard_0000.jsonl.zst",
+"size": 15152790421
+},
+{
+"path": "finepdfs-edu-1.0.0/release/lit_Latn/shard_0000.jsonl.zst",
+"size": 1134418537
+},
+{
+"path": "finepdfs-edu-1.0.0/release/lvs_Latn/shard_0000.jsonl.zst",
+"size": 512811219
+},
+{
+"path": "finepdfs-edu-1.0.0/release/mkd_Cyrl/shard_0000.jsonl.zst",
+"size": 362137520
+},
+{
+"path": "finepdfs-edu-1.0.0/release/mlt_Latn/shard_0000.jsonl.zst",
+"size": 104989672
+},
+{
+"path": "finepdfs-edu-1.0.0/release/nld_Latn/shard_0000.jsonl.zst",
+"size": 6486247219
+},
+{
+"path": "finepdfs-edu-1.0.0/release/nno_Latn/shard_0000.jsonl.zst",
+"size": 54022692
+},
+{
+"path": "finepdfs-edu-1.0.0/release/nob_Latn/shard_0000.jsonl.zst",
+"size": 1677017897
+},
+{
+"path": "finepdfs-edu-1.0.0/release/pol_Latn/shard_0000.jsonl.zst",
+"size": 10498079501
+},
+{
+"path": "finepdfs-edu-1.0.0/release/por_Latn/shard_0000.jsonl.zst",
+"size": 15744831659
+},
+{
+"path": "finepdfs-edu-1.0.0/release/ron_Latn/shard_0000.jsonl.zst",
+"size": 5240929423
+},
+{
+"path": "finepdfs-edu-1.0.0/release/slk_Latn/shard_0000.jsonl.zst",
+"size": 2403964823
+},
+{
+"path": "finepdfs-edu-1.0.0/release/slv_Latn/shard_0000.jsonl.zst",
+"size": 809112710
+},
+{
+"path": "finepdfs-edu-1.0.0/release/spa_Latn/shard_0000.jsonl.zst",
+"size": 35504970009
+},
+{
+"path": "finepdfs-edu-1.0.0/release/srp_Cyrl/shard_0000.jsonl.zst",
+"size": 2509091439
+},
+{
+"path": "finepdfs-edu-1.0.0/release/swe_Latn/shard_0000.jsonl.zst",
+"size": 4210219077
+},
+{
+"path": "finepdfs-edu-1.0.0/release/tur_Latn/shard_0000.jsonl.zst",
+"size": 2925951653
+},
+{
+"path": "finepdfs-edu-1.0.0/release/ukr_Cyrl/shard_0000.jsonl.zst",
+"size": 6932410577
+},
+{
+"path": "finephrase-0.0.0/release/shard_0000.jsonl.zst",
+"size": 224750797535
+},
+{
+"path": "finephrase-0.0.0/release/shard_0001.jsonl.zst",
+"size": 161730941202
+},
+{
+"path": "finephrase-0.0.0/release/shard_0002.jsonl.zst",
+"size": 141704642876
+},
+{
+"path": "finephrase-0.0.0/release/shard_0003.jsonl.zst",
+"size": 171441476546
+},
+{
+"path": "finephrase-0.0.0/release/shard_0004.jsonl.zst",
+"size": 200626081401
+},
+{
+"path": "finewiki-0.0.0/release/bos_Latn/shard_0000.jsonl.zst",
+"size": 187546497
+},
+{
+"path": "finewiki-0.0.0/release/bul_Cyrl/shard_0000.jsonl.zst",
+"size": 692765915
+},
+{
+"path": "finewiki-0.0.0/release/cat_Latn/shard_0000.jsonl.zst",
+"size": 2574760910
+},
+{
+"path": "finewiki-0.0.0/release/ces_Latn/shard_0000.jsonl.zst",
+"size": 1628116819
+},
+{
+"path": "finewiki-0.0.0/release/dan_Latn/shard_0000.jsonl.zst",
+"size": 529072200
+},
+{
+"path": "finewiki-0.0.0/release/deu_Latn/shard_0000.jsonl.zst",
+"size": 9498758381
+},
+{
+"path": "finewiki-0.0.0/release/ell_Grek/shard_0000.jsonl.zst",
+"size": 885334719
+},
+{
+"path": "finewiki-0.0.0/release/est_Latn/shard_0000.jsonl.zst",
+"size": 386688703
+},
+{
+"path": "finewiki-0.0.0/release/eus_Latn/shard_0000.jsonl.zst",
+"size": 553172418
+},
+{
+"path": "finewiki-0.0.0/release/fin_Latn/shard_0000.jsonl.zst",
+"size": 1176598847
+},
+{
+"path": "finewiki-0.0.0/release/fra_Latn/shard_0000.jsonl.zst",
+"size": 9359316929
+},
+{
+"path": "finewiki-0.0.0/release/gle_Latn/shard_0000.jsonl.zst",
+"size": 62964587
+},
+{
+"path": "finewiki-0.0.0/release/glg_Latn/shard_0000.jsonl.zst",
+"size": 481921872
+},
+{
+"path": "finewiki-0.0.0/release/hrv_Latn/shard_0000.jsonl.zst",
+"size": 392699400
+},
+{
+"path": "finewiki-0.0.0/release/hun_Latn/shard_0000.jsonl.zst",
+"size": 1494986773
+},
+{
+"path": "finewiki-0.0.0/release/isl_Latn/shard_0000.jsonl.zst",
+"size": 80740279
+},
+{
+"path": "finewiki-0.0.0/release/ita_Latn/shard_0000.jsonl.zst",
+"size": 5684126216
+},
+{
+"path": "finewiki-0.0.0/release/lav_Latn/shard_0000.jsonl.zst",
+"size": 249924634
+},
+{
+"path": "finewiki-0.0.0/release/lit_Latn/shard_0000.jsonl.zst",
+"size": 323825438
+},
+{
+"path": "finewiki-0.0.0/release/mkd_Cyrl/shard_0000.jsonl.zst",
+"size": 436800058
+},
+{
+"path": "finewiki-0.0.0/release/mlt_Latn/shard_0000.jsonl.zst",
+"size": 32893268
+},
+{
+"path": "finewiki-0.0.0/release/nld_Latn/shard_0000.jsonl.zst",
+"size": 2762621986
+},
+{
+"path": "finewiki-0.0.0/release/nor_Latn/shard_0000.jsonl.zst",
+"size": 961398300
+},
+{
+"path": "finewiki-0.0.0/release/pol_Latn/shard_0000.jsonl.zst",
+"size": 3357300005
+},
+{
+"path": "finewiki-0.0.0/release/por_Latn/shard_0000.jsonl.zst",
+"size": 3315743963
+},
+{
+"path": "finewiki-0.0.0/release/ron_Latn/shard_0000.jsonl.zst",
+"size": 889194773
+},
+{
+"path": "finewiki-0.0.0/release/slk_Latn/shard_0000.jsonl.zst",
+"size": 390871708
+},
+{
+"path": "finewiki-0.0.0/release/slv_Latn/shard_0000.jsonl.zst",
+"size": 404136420
+},
+{
+"path": "finewiki-0.0.0/release/spa_Latn/shard_0000.jsonl.zst",
+"size": 6440871047
+},
+{
+"path": "finewiki-0.0.0/release/sqi_Latn/shard_0000.jsonl.zst",
+"size": 190216754
+},
+{
+"path": "finewiki-0.0.0/release/srp_Cyrl/shard_0000.jsonl.zst",
+"size": 1598048730
+},
+{
+"path": "finewiki-0.0.0/release/swe_Latn/shard_0000.jsonl.zst",
+"size": 2351359591
+},
+{
+"path": "finewiki-0.0.0/release/tur_Latn/shard_0000.jsonl.zst",
+"size": 1256689906
+},
+{
+"path": "finewiki-0.0.0/release/ukr_Cyrl/shard_0000.jsonl.zst",
+"size": 4246361207
+},
+{
+"path": "hplt-4.0/release/clean/als_Latn/shard_0000.jsonl.zst",
+"size": 16585402025
+},
+{
+"path": "hplt-4.0/release/clean/bos_Latn/shard_0000.jsonl.zst",
+"size": 14269435817
+},
+{
+"path": "hplt-4.0/release/clean/bul_Cyrl/shard_0000.jsonl.zst",
+"size": 90338893815
+},
+{
+"path": "hplt-4.0/release/clean/cat_Latn/shard_0000.jsonl.zst",
+"size": 41274757696
+},
+{
+"path": "hplt-4.0/release/clean/ces_Latn/shard_0000.jsonl.zst",
+"size": 138728978633
+},
+{
+"path": "hplt-4.0/release/clean/ces_Latn/shard_0001.jsonl.zst",
+"size": 5408573549
+},
+{
+"path": "hplt-4.0/release/clean/dan_Latn/shard_0000.jsonl.zst",
+"size": 78954306620
+},
+{
+"path": "hplt-4.0/release/clean/deu_Latn/shard_0000.jsonl.zst",
+"size": 155757857157
+},
+{
+"path": "hplt-4.0/release/clean/deu_Latn/shard_0001.jsonl.zst",
+"size": 185765694212
+},
+{
+"path": "hplt-4.0/release/clean/deu_Latn/shard_0002.jsonl.zst",
+"size": 195687257261
+},
+{
+"path": "hplt-4.0/release/clean/ekk_Latn/shard_0000.jsonl.zst",
+"size": 30640110128
+},
+{
+"path": "hplt-4.0/release/clean/ell_Grek/shard_0000.jsonl.zst",
+"size": 120883775152
+},
+{
+"path": "hplt-4.0/release/clean/ell_Grek/shard_0001.jsonl.zst",
+"size": 12408266601
+},
+{
+"path": "hplt-4.0/release/clean/eng_Latn/ab/shard_0000.jsonl.zst",
+"size": 63055888275
+},
+{
+"path": "hplt-4.0/release/clean/eng_Latn/ccc/shard_0000.jsonl.zst",
+"size": 163281956796
+},
+{
+"path": "hplt-4.0/release/clean/eng_Latn/ccc/shard_0001.jsonl.zst",
+"size": 175560167537
+},
+{
+"path": "hplt-4.0/release/clean/eng_Latn/ccc/shard_0002.jsonl.zst",
+"size": 229178706619
+},
+{
+"path": "hplt-4.0/release/clean/eng_Latn/ccc/shard_0003.jsonl.zst",
+"size": 82176540016
+},
+{
+"path": "hplt-4.0/release/clean/eng_Latn/ia/shard_0000.jsonl.zst",
+"size": 153373262011
+},
+{
+"path": "hplt-4.0/release/clean/eng_Latn/ia/shard_0001.jsonl.zst",
+"size": 168776575971
+},
+{
+"path": "hplt-4.0/release/clean/eus_Latn/shard_0000.jsonl.zst",
+"size": 5204880557
+},
+{
+"path": "hplt-4.0/release/clean/fin_Latn/shard_0000.jsonl.zst",
+"size": 77084510955
+},
+{
+"path": "hplt-4.0/release/clean/fra_Latn/shard_0000.jsonl.zst",
+"size": 122296577966
+},
+{
+"path": "hplt-4.0/release/clean/fra_Latn/shard_0001.jsonl.zst",
+"size": 144459102310
+},
+{
+"path": "hplt-4.0/release/clean/fra_Latn/shard_0002.jsonl.zst",
+"size": 236682811151
+},
+{
+"path": "hplt-4.0/release/clean/gle_Latn/shard_0000.jsonl.zst",
+"size": 1519129477
+},
+{
+"path": "hplt-4.0/release/clean/glg_Latn/shard_0000.jsonl.zst",
+"size": 5997087500
+},
+{
+"path": "hplt-4.0/release/clean/hrv_Latn/shard_0000.jsonl.zst",
+"size": 34125360159
+},
+{
+"path": "hplt-4.0/release/clean/hun_Latn/shard_0000.jsonl.zst",
+"size": 98358669820
+},
+{
+"path": "hplt-4.0/release/clean/hun_Latn/shard_0001.jsonl.zst",
+"size": 13925425785
+},
+{
+"path": "hplt-4.0/release/clean/isl_Latn/shard_0000.jsonl.zst",
+"size": 7476461221
+},
+{
+"path": "hplt-4.0/release/clean/ita_Latn/shard_0000.jsonl.zst",
+"size": 156995113511
+},
+{
+"path": "hplt-4.0/release/clean/ita_Latn/shard_0001.jsonl.zst",
+"size": 111066711463
+},
+{
+"path": "hplt-4.0/release/clean/lit_Latn/shard_0000.jsonl.zst",
+"size": 43151692256
+},
+{
+"path": "hplt-4.0/release/clean/ltg_Latn/shard_0000.jsonl.zst",
+"size": 22042135
+},
+{
+"path": "hplt-4.0/release/clean/lvs_Latn/shard_0000.jsonl.zst",
+"size": 23854117133
+},
+{
+"path": "hplt-4.0/release/clean/mkd_Cyrl/shard_0000.jsonl.zst",
+"size": 11907295209
+},
+{
+"path": "hplt-4.0/release/clean/mlt_Latn/shard_0000.jsonl.zst",
+"size": 1302294886
+},
+{
+"path": "hplt-4.0/release/clean/nld_Latn/shard_0000.jsonl.zst",
+"size": 131581966812
+},
+{
+"path": "hplt-4.0/release/clean/nld_Latn/shard_0001.jsonl.zst",
+"size": 57263945813
+},
+{
+"path": "hplt-4.0/release/clean/nno_Latn/shard_0000.jsonl.zst",
+"size": 2281115419
+},
+{
+"path": "hplt-4.0/release/clean/nob_Latn/shard_0000.jsonl.zst",
+"size": 49302944448
+},
+{
+"path": "hplt-4.0/release/clean/pol_Latn/shard_0000.jsonl.zst",
+"size": 139112930988
+},
+{
+"path": "hplt-4.0/release/clean/pol_Latn/shard_0001.jsonl.zst",
+"size": 84301297435
+},
+{
+"path": "hplt-4.0/release/clean/por_Latn/shard_0000.jsonl.zst",
+"size": 139653252764
+},
+{
+"path": "hplt-4.0/release/clean/por_Latn/shard_0001.jsonl.zst",
+"size": 116506397408
+},
+{
+"path": "hplt-4.0/release/clean/ron_Latn/shard_0000.jsonl.zst",
+"size": 105015202815
+},
+{
+"path": "hplt-4.0/release/clean/slk_Latn/shard_0000.jsonl.zst",
+"size": 61514186611
+},
+{
+"path": "hplt-4.0/release/clean/slv_Latn/shard_0000.jsonl.zst",
+"size": 34101350070
+},
+{
+"path": "hplt-4.0/release/clean/spa_Latn/shard_0000.jsonl.zst",
+"size": 150452604312
+},
+{
+"path": "hplt-4.0/release/clean/spa_Latn/shard_0001.jsonl.zst",
+"size": 159429073183
+},
+{
+"path": "hplt-4.0/release/clean/spa_Latn/shard_0002.jsonl.zst",
+"size": 188504522063
+},
+{
+"path": "hplt-4.0/release/clean/spa_Latn/shard_0003.jsonl.zst",
+"size": 118272763317
+},
+{
+"path": "hplt-4.0/release/clean/srp_Cyrl/shard_0000.jsonl.zst",
+"size": 17582798332
+},
+{
+"path": "hplt-4.0/release/clean/srp_Latn/shard_0000.jsonl.zst",
+"size": 1884133065
+},
+{
+"path": "hplt-4.0/release/clean/swe_Latn/shard_0000.jsonl.zst",
+"size": 108534662049
+},
+{
+"path": "hplt-4.0/release/clean/tur_Latn/shard_0000.jsonl.zst",
+"size": 115368824436
+},
+{
+"path": "hplt-4.0/release/clean/tur_Latn/shard_0001.jsonl.zst",
+"size": 42605397217
+},
+{
+"path": "hplt-4.0/release/clean/ukr_Cyrl/shard_0000.jsonl.zst",
+"size": 106222987362
+},
+{
+"path": "hplt-4.0/release/clean/ukr_Cyrl/shard_0001.jsonl.zst",
+"size": 33790289959
+},
+{
+"path": "hplt-4.0/release/noisy/als_Latn/shard_0000.jsonl.zst",
+"size": 2284478312
+},
+{
+"path": "hplt-4.0/release/noisy/bos_Latn/shard_0000.jsonl.zst",
+"size": 3202855067
+},
+{
+"path": "hplt-4.0/release/noisy/bul_Cyrl/shard_0000.jsonl.zst",
+"size": 8749974282
+},
+{
+"path": "hplt-4.0/release/noisy/cat_Latn/shard_0000.jsonl.zst",
+"size": 6904346375
+},
+{
+"path": "hplt-4.0/release/noisy/dan_Latn/shard_0000.jsonl.zst",
+"size": 9395392603
+},
+{
+"path": "hplt-4.0/release/noisy/ekk_Latn/shard_0000.jsonl.zst",
+"size": 5513120270
+},
+{
+"path": "hplt-4.0/release/noisy/eus_Latn/shard_0000.jsonl.zst",
+"size": 1055406246
+},
+{
+"path": "hplt-4.0/release/noisy/fin_Latn/shard_0000.jsonl.zst",
+"size": 8133628162
+},
+{
+"path": "hplt-4.0/release/noisy/gle_Latn/shard_0000.jsonl.zst",
+"size": 247893006
+},
+{
+"path": "hplt-4.0/release/noisy/glg_Latn/shard_0000.jsonl.zst",
+"size": 1335513135
+},
+{
+"path": "hplt-4.0/release/noisy/hrv_Latn/shard_0000.jsonl.zst",
+"size": 3943699613
+},
+{
+"path": "hplt-4.0/release/noisy/isl_Latn/shard_0000.jsonl.zst",
+"size": 1366177309
+},
+{
+"path": "hplt-4.0/release/noisy/lit_Latn/shard_0000.jsonl.zst",
+"size": 6103145242
+},
+{
+"path": "hplt-4.0/release/noisy/ltg_Latn/shard_0000.jsonl.zst",
+"size": 6264655
+},
+{
+"path": "hplt-4.0/release/noisy/lvs_Latn/shard_0000.jsonl.zst",
+"size": 3599861017
+},
+{
+"path": "hplt-4.0/release/noisy/mkd_Cyrl/shard_0000.jsonl.zst",
+"size": 1706398476
+},
+{
+"path": "hplt-4.0/release/noisy/mlt_Latn/shard_0000.jsonl.zst",
+"size": 184289166
+},
+{
+"path": "hplt-4.0/release/noisy/nno_Latn/shard_0000.jsonl.zst",
+"size": 972855177
+},
+{
+"path": "hplt-4.0/release/noisy/nob_Latn/shard_0000.jsonl.zst",
+"size": 7269708905
+},
+{
+"path": "hplt-4.0/release/noisy/ron_Latn/shard_0000.jsonl.zst",
+"size": 25190381113
+},
+{
+"path": "hplt-4.0/release/noisy/slk_Latn/shard_0000.jsonl.zst",
+"size": 9743987604
+},
+{
+"path": "hplt-4.0/release/noisy/slv_Latn/shard_0000.jsonl.zst",
+"size": 5079797965
+},
+{
+"path": "hplt-4.0/release/noisy/srp_Cyrl/shard_0000.jsonl.zst",
+"size": 1688675543
+},
+{
+"path": "hplt-4.0/release/noisy/srp_Latn/shard_0000.jsonl.zst",
+"size": 9253142341
+},
+{
+"path": "hplt-4.0/release/noisy/ukr_Cyrl/shard_0000.jsonl.zst",
+"size": 7392650138
+},
+{
+"path": "megamath-0.0.0/release/shard_0000.jsonl.zst",
+"size": 26803775591
+},
+{
+"path": "megamath-0.0.0/release/shard_0001.jsonl.zst",
+"size": 113126817499
+},
+{
+"path": "megamath-0.0.0/release/shard_0002.jsonl.zst",
+"size": 185592178263
+},
+{
+"path": "megamath-0.0.0/release/shard_0003.jsonl.zst",
+"size": 11147271933
+},
+{
+"path": "mixture-vitae-1.0/release/shard_0000.jsonl.zst",
+"size": 103252786226
+},
+{
+"path": "mixture-vitae-1.0/release/shard_0001.jsonl.zst",
+"size": 103125705555
+},
+{
+"path": "mixture-vitae-1.0/release/shard_0002.jsonl.zst",
+"size": 86329166881
+},
+{
+"path": "mixture-vitae-1.0/release/shard_0003.jsonl.zst",
+"size": 156837585420
+},
+{
+"path": "mixture-vitae-1.0/release/shard_0004.jsonl.zst",
+"size": 39313851279
+},
+{
+"path": "nemotron-cc-1.0/release/high/actual/shard_0000.jsonl.zst",
+"size": 165847257802
+},
+{
+"path": "nemotron-cc-1.0/release/high/actual/shard_0001.jsonl.zst",
+"size": 174149454941
+},
+{
+"path": "nemotron-cc-1.0/release/high/actual/shard_0002.jsonl.zst",
+"size": 178790631201
+},
+{
+"path": "nemotron-cc-1.0/release/high/actual/shard_0003.jsonl.zst",
+"size": 189272429755
+},
+{
+"path": "nemotron-cc-1.0/release/high/actual/shard_0005.jsonl.zst",
+"size": 119276618098
+},
+{
+"path": "nemotron-cc-1.0/release/medium-high/actual/shard_0000.jsonl.zst",
+"size": 202087616415
+}
+]
