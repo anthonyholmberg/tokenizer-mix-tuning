@@ -1,0 +1,7 @@
+# Python 3.9+
+sentencepiece
+# outside tokenizers (Qwen3, Gemma 3, gpt-oss) for the new-language targets
+transformers
+# FLORES+ (gated: openlanguagedata/flores_plus, needs `hf auth login`)
+datasets
+huggingface_hub

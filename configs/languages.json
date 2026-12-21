@@ -1,0 +1,17 @@
+{
+  "_about": "New (non-EU) languages the tuner can add. flores = FLORES+ code used for targets; start_share = first-round share of the training text; text / pin_model = paths in the work dir ({code} = FLORES+ code, {size} = --single-size). bin/prep_language.sh makes exactly these files.",
+  "_defaults": {
+    "text": "runs/single/{code}/data/{code}_{size}gb.txt",
+    "pin_model": "runs/single/{code}/models/{code}_1gb_v64k"
+  },
+  "zh_hans": {"flores": "cmn_Hans", "start_share": 0.036},
+  "zh_hant": {"flores": "cmn_Hant", "start_share": 0.004},
+  "ja": {"flores": "jpn_Jpan", "start_share": 0.02},
+  "ru": {"flores": "rus_Cyrl", "start_share": 0.015},
+  "hi": {"flores": "hin_Deva", "start_share": 0.015},
+  "ar": {"flores": "arb_Arab", "start_share": 0.01},
+  "fa": {"flores": "pes_Arab", "start_share": 0.01},
+  "ko": {"flores": "kor_Hang", "start_share": 0.01},
+  "vi": {"flores": "vie_Latn", "start_share": 0.015},
+  "he": {"flores": "heb_Hebr", "start_share": 0.01}
+}

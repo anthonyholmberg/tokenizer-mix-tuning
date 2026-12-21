@@ -1,0 +1,19 @@
+{
+  "_about": "Same languages as languages.json, with the file layout of the tok-zh work dir on the GB10s, where Chinese was prepared before the uniform layout existed. Used by experiments/2026-12-21_new_languages.sh.",
+  "_defaults": {
+    "text": "runs/single/{code}/data/{code}_{size}gb.txt",
+    "pin_model": "runs/single/{code}/models/{code}_1gb_v64k"
+  },
+  "zh_hans": {"flores": "cmn_Hans", "start_share": 0.036,
+              "text": "data/zh_1gb.txt", "pin_model": "models/zh_1gb_v64k"},
+  "zh_hant": {"flores": "cmn_Hant", "start_share": 0.004,
+              "text": "runs/hant/data/zhhant_0.1gb.txt", "pin_model": "runs/hant/models/hant0.10_v64k"},
+  "ja": {"flores": "jpn_Jpan", "start_share": 0.02},
+  "ru": {"flores": "rus_Cyrl", "start_share": 0.015},
+  "hi": {"flores": "hin_Deva", "start_share": 0.015},
+  "ar": {"flores": "arb_Arab", "start_share": 0.01},
+  "fa": {"flores": "pes_Arab", "start_share": 0.01},
+  "ko": {"flores": "kor_Hang", "start_share": 0.01},
+  "vi": {"flores": "vie_Latn", "start_share": 0.015},
+  "he": {"flores": "heb_Hebr", "start_share": 0.01}
+}

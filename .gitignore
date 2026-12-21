@@ -1,0 +1,20 @@
+# machine-specific settings
+local.env
+.venv/
+.hf-cache/
+
+# data and outputs (keep these in the work dir, not in the repo)
+data/
+models/
+runs/
+logs/
+*.txt.gz
+*.tar.gz
+*.jsonl
+!tests/**/*.jsonl
+*.model
+*.vocab
+
+# Python
+__pycache__/
+*.pyc
