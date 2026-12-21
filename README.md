@@ -8,9 +8,8 @@ The idea: train a full tokenizer from a mix, measure every language, move share 
 towards languages that miss their target and away from those that overshoot, and repeat until one
 training run meets every limit. English gets whatever share is left, with a floor.
 
-> **Status: incomplete.** The scripts import helper modules that are not in this repo yet:
-> `eval_lang.py`, `langmap.py`, `train_spm_ext.py`, `fertility_compare.py`, `prepare_data.py`,
-> `truncate_spm.py` and `build_baby_mix.py`. Nothing runs until they are added to `scripts/`.
+> Training uses v2's recipe from the OpenEuroLLM tokenizer repo (`spm/train_spm_tok.py`), and the
+> EU, code and math evals use its eval suite. You need a checkout of that repo (see Requirements).
 
 ## What it checks
 
@@ -25,7 +24,7 @@ Characters per token on FLORES+ (devtest + dev), compared with a reference token
 
 ## Requirements
 
-- Python 3.9+ and `pip install -r requirements.txt`
+- Python 3.10+ and `pip install -r requirements.txt`
 - The OpenEuroLLM tokenizer repo (`TOKENIZER_REPO`): `spm/train_spm_tok.py` (the v2 training recipe),
   `spm/v2_eval_suite.jsonl`, `spm/eu_lang_val.jsonl` and the v2 model in `spm_v2_262k/`
 - A Hugging Face login with access to the gated
@@ -48,11 +47,23 @@ commands and configs are relative to it.
 
 ## Usage
 
-Run from the work dir with the venv active. `<repo>` is this repo.
+Run from the work dir with the venv active. `<repo>` is this repo. The Python scripts read the same
+settings as the shell scripts (`TOKENIZER_REPO`, `TOKMIX_WORK`, `FLORES_DIR`), so source `local.env` or
+pass `--repo`, `--root` and `--flores-dir`.
 
-**1. EU mix and proxy.** Build the EU corpus (English, EU languages, code, math) with
-`build_baby_mix.py`. It writes `<dir>/stats.json` (total bytes, share per source) and `<dir>/parts/<key>.txt`.
-Then train an EU-only tokenizer on it with `train_spm_ext.py`. Its characters are always pinned.
+**1. EU mix and proxy.** Stream the EU corpus (English, the 35 EU languages, code, math, in v2's
+70/18/7/5 split) from Prelude's `baby` release files, then train an EU-only tokenizer on it. Every
+mixed tokenizer pins the proxy's characters, and the report compares against it:
+
+```bash
+python <repo>/scripts/build_baby_mix.py --out-dir runs/eu/data --total-gb 20 --cm-extra 3
+python <repo>/scripts/train_spm_ext.py --input runs/eu/data/eu_mix.txt \
+  --output_dir runs/eu/models/eu_v256k --vocab_size 262144
+```
+
+`--total-gb` is the corpus size per tuning round (6 GB gave almost the same shares as 20 GB).
+`--eu-extra` (default 2.5) and `--cm-extra` collect more text than the base share, so the loop can raise
+a language's share. The release file list with sizes is `scripts/resources/baby_release_files.json`.
 
 **2. Each new language.** Text from HPLT 3.0, a 64k tokenizer whose characters get pinned, and a sweep
 of how many entries the language needs:
@@ -121,7 +132,10 @@ Add an entry to `configs/languages.json` (key, FLORES+ code, starting share), ru
 
 ```
 bin/            run_vocab_search.sh, prep_language.sh
-scripts/        tune_mix.py (the loop), init_args.py, fertility_multi.py, common.py
+scripts/        tune_mix.py (the loop), init_args.py (warm starts), fertility_multi.py (report),
+                build_baby_mix.py (EU mix), prepare_data.py (HPLT text), train_spm_ext.py (training with
+                pinned characters), truncate_spm.py, eval_lang.py (entries-needed sweep, token counting),
+                langmap.py (language codes, FLORES+), common.py (paths, language registry)
 configs/        languages.json (new-language registry), languages_tok-zh.json (GB10 work-dir layout)
 experiments/    dated run scripts, kept as a record
 local.env       your paths (git-ignored; copy from local.env.example)

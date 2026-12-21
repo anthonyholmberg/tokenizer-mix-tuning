@@ -1,7 +1,7 @@
-# Python 3.9+
+# Python 3.10+ (tested with 3.12 and 3.13)
 sentencepiece
-# outside tokenizers (Qwen3, Gemma 3, gpt-oss) for the new-language targets
-transformers
-# FLORES+ (gated: openlanguagedata/flores_plus, needs `hf auth login`)
-datasets
-huggingface_hub
+protobuf               # reading and truncating SentencePiece model files
+requests
+zstandard              # streaming HPLT and Prelude .jsonl.zst files
+huggingface_hub        # FLORES+ (gated: openlanguagedata/flores_plus)
+transformers           # outside tokenizers (Qwen3, Gemma 3, gpt-oss) for the new-language targets

@@ -21,6 +21,11 @@ def tokenizer_repo_default():
     return os.environ.get("TOKENIZER_REPO")
 
 
+def flores_dir_default():
+    """Local FLORES+ copy (<dir>/<split>/<code>.jsonl), env FLORES_DIR; None = download from Hugging Face."""
+    return os.environ.get("FLORES_DIR") or None
+
+
 def require_repo(repo):
     if not repo:
         raise SystemExit("no tokenizer repo: pass --repo or set TOKENIZER_REPO "

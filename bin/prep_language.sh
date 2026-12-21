@@ -41,7 +41,7 @@ mkdir -p "$D/data" "$D/models" "$D/results"
 if [ ! -f "$D/data/.done" ]; then
   echo "$(ts) [$L] text from HPLT ($SIZES GB)"
   # shellcheck disable=SC2086
-  if python -u "$S/prepare_data.py" --map-url "$HPLT/$L.map" --out-dir "$D/data" --prefix "$L" \
+  if python -u "$S/prepare_data.py" --lang "$L" --hplt "$HPLT" --out-dir "$D/data" \
        --sizes-gb $SIZES > "logs/prep_$L.log" 2>&1; then
     touch "$D/data/.done"
   else

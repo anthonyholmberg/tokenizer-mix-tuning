@@ -9,7 +9,9 @@ Eval sets (each per language, English included):
   wikipedia   Wikipedia, 200 sentences (repo spm/eu_lang_val.jsonl): the v1 report's set (no Georgian)
   domains     the v2 suite's other domains: Python code, math (MATH + GSM8K), chat (ChatML), PDFs (5 languages)
 
-Fertility = tokens per word, exactly as spm/fertility.py (see fertility_compare.py).
+Fertility = tokens per word, computed exactly as the tokenizer repo's spm/fertility.py (the method behind the
+v2 model card): words = whitespace split, framework specials excluded, byte-fallback pieces counted,
+averaged per sentence.
 Models: v1 and v2 from the tokenizer repo (--v1, --v2; skipped if missing), the real-data proxy
 (--proxy), tuned runs (--tuned LABEL=TUNE_DIR: the converged round, else the last), extra --model LABEL=DIR.
 Relative paths are relative to --root (the work dir).
@@ -19,16 +21,43 @@ Outputs (--out-dir): fertility_all.csv, report.md
 import argparse
 import csv
 import json
+import re
 import sys
 from collections import defaultdict
 from pathlib import Path
 
 sys.path.insert(0, str(Path(__file__).resolve().parent))
-from common import require_repo, tokenizer_repo_default, work_dir_default  # noqa: E402
-from fertility_compare import count_words, is_spm_special, tuned_model  # noqa: E402
+from common import flores_dir_default, require_repo, tokenizer_repo_default, work_dir_default  # noqa: E402
 from langmap import EU_KEYS, NAMES, flores_code, load_flores_splits  # noqa: E402
 
 import sentencepiece as spm  # noqa: E402
+
+
+# --- identical to the tokenizer repo's spm/fertility.py ----------------------
+def count_words(text):
+    text = text.strip()
+    return len(re.split(r"\s+", text)) if text else 0
+
+
+def is_spm_special(piece):
+    if piece.startswith("<0x") and piece.endswith(">") and len(piece) == 6:
+        return False  # byte-fallback = real content
+    return piece in {"<s>", "</s>", "<unk>", "<pad>", "<bos>", "<eos>"} or (piece.startswith("<") and piece.endswith(">"))
+# -----------------------------------------------------------------------------
+
+
+def tuned_model(root, tune_dir):
+    """(label, model dir) of a tuning run's converged round, else its last round; (None, None) if none."""
+    f = root / tune_dir / "iterations.csv"
+    if not f.is_file():
+        return None, None
+    rows = list(csv.DictReader(open(f)))
+    if not rows:
+        return None, None
+    conv = [r for r in rows if r.get("converged") == "True"]
+    r = conv[-1] if conv else rows[-1]
+    it = int(r["iter"])
+    return f"tuned (round {it}{'' if conv else ', not converged'})", root / tune_dir / f"models/iter_{it:02d}"
 
 DOMAIN_NAMES = {"code:Python": "Code (Python)", "math:math_gsm": "Math (MATH + GSM8K)",
                 "chat:chatml_multi": "Chat (ChatML)", "pdf:en": "PDF English", "pdf:de": "PDF German",
@@ -57,7 +86,7 @@ def main():
     ap.add_argument("--tuned", action="append", default=[], help="LABEL=TUNE_DIR")
     ap.add_argument("--model", action="append", default=[], help="LABEL=DIR")
     ap.add_argument("--max-heldout-units", type=int, default=3000)
-    ap.add_argument("--flores-dir", default=None)
+    ap.add_argument("--flores-dir", default=flores_dir_default(), help="local FLORES+ copy (env FLORES_DIR)")
     ap.add_argument("--cache-dir", default=None)
     ap.add_argument("--out-dir", required=True)
     args = ap.parse_args()

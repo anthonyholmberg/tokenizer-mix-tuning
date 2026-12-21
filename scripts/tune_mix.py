@@ -35,7 +35,8 @@ from collections import defaultdict
 from pathlib import Path
 
 sys.path.insert(0, str(Path(__file__).resolve().parent))
-from common import DEFAULT_LANG_CONFIG, load_languages, require_repo, tokenizer_repo_default, work_dir_default  # noqa: E402
+from common import (DEFAULT_LANG_CONFIG, flores_dir_default, load_languages, require_repo,  # noqa: E402
+                    tokenizer_repo_default, work_dir_default)
 from eval_lang import HfTok, SpmTok  # noqa: E402
 from langmap import flores_code, load_flores_splits  # noqa: E402
 from train_spm_ext import single_chars  # noqa: E402
@@ -107,7 +108,7 @@ def main():
     ap.add_argument("--eu-max-step", type=float, default=1.25, help="largest share increase per round for an EU language")
     ap.add_argument("--hf-models", nargs="*", default=["Qwen/Qwen3-8B", "openai/gpt-oss-20b", "google/gemma-3-4b-it"])
     ap.add_argument("--targets-json", default=None, help="skip HF baselines; JSON {flores_code: target c/t}")
-    ap.add_argument("--flores-dir", default=None)
+    ap.add_argument("--flores-dir", default=flores_dir_default(), help="local FLORES+ copy (env FLORES_DIR)")
     ap.add_argument("--cache-dir", default=None)
     ap.add_argument("--eu-parts-dir", default=None,
                     help="where the EU-language text files are (default: <eu-data-dir>/parts)")
@@ -171,14 +172,14 @@ def main():
     for k in eu_langs:
         p = eu_parts / f"{k}.txt"
         sources[k] = p if p.is_file() and p.stat().st_size > 0 else parts / f"{k}.txt"
-    log(f"EU-language text from {eu_parts} "
-        f"({sum(1 for k in eu_langs if sources[k].parent == eu_parts)}/{len(eu_langs)} languages found there)")
     for k in [k for k, p in sources.items() if not p.is_file()]:
         log(f"[skip] no text for {k} ({sources[k]}); dropping it from the mix")
         del sources[k]
         fixed.pop(k, None)
         if k in eu_langs:
             eu_langs.remove(k)
+    log(f"EU-language text for {len(eu_langs)} languages "
+        f"({sum(1 for k in eu_langs if sources[k].parent == eu_parts)} from {eu_parts})")
     new_files = {k: root / e["text"].replace("{size}", args.single_size) for k, e in NEW.items()}
     for spec in args.file:
         k, _, pth = spec.partition("=")
@@ -205,6 +206,10 @@ def main():
     for k in new:
         code = NEW[k]["flores"]
         sets[f"floresplus:{code}"] = load_flores_splits(code, args.flores_splits, args.flores_dir, args.cache_dir)
+    empty = [k for k in new if not sets[f"floresplus:{NEW[k]['flores']}"]]
+    if empty:
+        raise SystemExit(f"FLORES+ missing for new languages {empty}: their targets are measured on it; "
+                         "check `hf auth whoami` and access to openlanguagedata/flores_plus, or set FLORES_DIR")
     if args.eu_eval == "floresplus":
         missing = []
         for l in ["en"] + eu_langs:
