@@ -115,7 +115,12 @@ def main():
     ap.add_argument("--init-from", default=None, help="iterations.csv of an earlier tuning run to start from")
     ap.add_argument("--init-iter", type=int, default=None, help="round of --init-from to start from (default: last)")
     ap.add_argument("--eu-data-dir", required=True,
-                    help="EU mix dir with stats.json and parts/ (en, code, math), made by build_baby_mix.py")
+                    help="EU mix dir with stats.json and parts/ (en, code, math), made by build_baby_mix.py "
+                         "or build_flag_mix.py")
+    ap.add_argument("--eu-stats", default=None,
+                    help="shares file to use (default <eu-data-dir>/stats.json), e.g. <eu-data-dir>/stats_t0.3.json")
+    ap.add_argument("--init-only-new", action="store_true",
+                    help="with --init-from: take only the new languages' shares (the run used another EU base)")
     ap.add_argument("--eu-eval", choices=["suite", "floresplus"], default="suite",
                     help="EU languages and English measured on the v2 suite's 200 FLORES sentences, "
                          "or on full FLORES+ (--flores-splits)")
@@ -162,7 +167,9 @@ def main():
     (out / "logs").mkdir(parents=True, exist_ok=True)
 
     # ------------------------------------------------ sources and fixed shares
-    eu_stats = json.loads((root / args.eu_data_dir / "stats.json").read_text())
+    stats_file = root / (args.eu_stats or Path(args.eu_data_dir) / "stats.json")
+    eu_stats = json.loads(stats_file.read_text())
+    log(f"EU base shares from {stats_file}")
     total = eu_stats["total_bytes"]
     parts = root / args.eu_data_dir / "parts"
     fixed = {k: v for k, v in eu_stats["shares"].items() if k != "en" and v > 0}
@@ -284,13 +291,15 @@ def main():
         for k in new:
             if row.get(f"share_{k}"):
                 shares[k] = float(row[f"share_{k}"])
-        for l in eu_langs:
-            if row.get(f"eushare_{l}"):
-                shares[l] = float(row[f"eushare_{l}"])
-        for c in CM:
-            if row.get(f"cmshare_{c}"):
-                shares[c] = float(row[f"cmshare_{c}"])
-        log(f"starting from round {row['iter']} of {args.init_from}")
+        if not args.init_only_new:
+            for l in eu_langs:
+                if row.get(f"eushare_{l}"):
+                    shares[l] = float(row[f"eushare_{l}"])
+            for c in CM:
+                if row.get(f"cmshare_{c}"):
+                    shares[c] = float(row[f"cmshare_{c}"])
+        log(f"starting from round {row['iter']} of {args.init_from}"
+            + (" (new-language shares only)" if args.init_only_new else ""))
         # shares in iterations.csv are rounded to 5 decimals: a run that ended exactly at the English
         # floor can come back a hair below it; scale the other shares down to fit
         rest = sum(v for k, v in shares.items() if k != "en")

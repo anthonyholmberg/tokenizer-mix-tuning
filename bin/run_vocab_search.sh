@@ -25,6 +25,8 @@
 #   FILES           extra "key=path" data files, space-separated (default none)
 #   HANT_FILE       Traditional Chinese text, if not the registry's (default none)
 #   TARGETS_JSON    fixed targets for the new languages (default: measured once, by the first size)
+#   EU_STATS        shares file of the EU base (default $EU_DATA/stats.json), e.g. $EU_DATA/stats_t0.3.json
+#   INIT_NEW_ONLY   1: the first size takes only the new languages' shares from INIT_FROM (another EU base)
 #   CM_TOL (0.005), EU_LOWER (1), FLORES_DIR, EXTRA_TUNE (extra tune_mix.py arguments)
 set -uo pipefail
 CODE_DIR=$(cd "$(dirname "${BASH_SOURCE[0]}")/.." && pwd)
@@ -49,6 +51,8 @@ HANT_FILE=${HANT_FILE:-}
 FILES=${FILES:-}
 TARGETS_JSON=${TARGETS_JSON:-}
 EXTRA_TUNE=${EXTRA_TUNE:-}
+EU_STATS=${EU_STATS:-}
+INIT_NEW_ONLY=${INIT_NEW_ONLY:-0}
 FLORES_DIR=${FLORES_DIR:-}
 cd "$WORK" || exit 1
 mkdir -p logs runs
@@ -73,7 +77,7 @@ fl=(); [ -n "$FLORES_DIR" ] && fl=(--flores-dir "$FLORES_DIR")
 file_args=()
 for f in $FILES; do file_args+=(--file "$f"); [ -f "${f#*=}" ] || { echo "$(ts) missing ${f#*=}"; exit 1; }; done
 [ -n "$HANT_FILE" ] && file_args+=(--hant-file "$HANT_FILE")
-for f in "$EU_DATA/stats.json" "$REF_MODEL/tokenizer.model" "$V2/tokenizer.model"; do
+for f in "${EU_STATS:-$EU_DATA/stats.json}" "$REF_MODEL/tokenizer.model" "$V2/tokenizer.model"; do
   [ -f "$f" ] || { echo "$(ts) missing $f"; exit 1; }
 done
 
@@ -87,17 +91,20 @@ run_size() {  # vocab -> sets conv, stop, out
   if [ -f "$out/result.json" ]; then
     echo "$(ts) $V: already done ($out)"
   else
-    local init=() tj=() eul=()
+    local init=() tj=() eul=() es=()
     # shellcheck disable=SC2207
     [ -n "$prev" ] && init=($(python "$CODE_DIR/scripts/init_args.py" "$prev" --any))
     [ -n "$TARGETS_JSON" ] && tj=(--targets-json "$TARGETS_JSON")
     [ "$EU_LOWER" = 1 ] && eul=(--eu-lower)
+    [ -n "$EU_STATS" ] && es=(--eu-stats "$EU_STATS")
+    # the first size may start from a run on another EU base: take only its new-language shares
+    [ "$INIT_NEW_ONLY" = 1 ] && [ -n "$prev" ] && [ "$prev" = "$INIT_FROM" ] && init+=(--init-only-new)
     echo "=== $(ts) vocab $V ($((V / 1024))k) -> $out ${init[*]} ==="
     # shellcheck disable=SC2086
     python -u "$CODE_DIR/scripts/tune_mix.py" --root "$WORK" --repo "$TOKENIZER_REPO" --cache-dir "$HF_HUB_CACHE" \
       --lang-config "$LANG_CONFIG" --vocab "$V" --out-dir "$out" --eu-data-dir "$EU_DATA" --eu-ref "$V2" \
       --req-base "$REF_MODEL" --eu-eval floresplus --flores-splits devtest dev \
-      --langs $LANGS --margin 0 --max-iters 20 --cm-tol "$CM_TOL" "${eul[@]}" \
+      --langs $LANGS --margin 0 --max-iters 20 --cm-tol "$CM_TOL" "${eul[@]}" "${es[@]}" \
       "${file_args[@]}" "${tj[@]}" "${fl[@]}" "${init[@]}" $EXTRA_TUNE \
       || echo "$(ts) vocab $V: tuning ended with an error"
   fi
