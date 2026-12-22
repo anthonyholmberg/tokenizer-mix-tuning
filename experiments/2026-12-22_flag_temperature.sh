@@ -73,7 +73,8 @@ if want report; then
   models=()
   for w in $WEIGHTS; do
     M=$D/models/${w}_ka_v$((VOCAB / 1024))k
-    [ -f "$M/tokenizer.model" ] && models+=(--model "$w=$M")
+    lab=$w; [ "$w" = v2 ] && lab="v2 recipe"   # "v2" is taken by the real v2 tokenizer
+    [ -f "$M/tokenizer.model" ] && models+=(--model "$lab=$M")
   done
   prox=(); [ -f "$PROXY/tokenizer.model" ] && prox=(--proxy "$PROXY")
   echo "$(ts) [report] ${models[*]}"

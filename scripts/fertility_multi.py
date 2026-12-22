@@ -158,6 +158,9 @@ def main():
     out = Path(args.out_dir) if Path(args.out_dir).is_absolute() else root / args.out_dir
     out.mkdir(parents=True, exist_ok=True)
     labels = [l for l, _ in models]
+    dup = sorted({l for l in labels if labels.count(l) > 1})
+    if dup:  # results are stored by label: a repeated label would silently overwrite another model
+        raise SystemExit(f"two models share the label(s) {dup}; give each --model / --tuned its own label")
     with open(out / "fertility_all.csv", "w", newline="") as f:
         w = csv.writer(f)
         w.writerow(["set", "lang", "name"] + labels)
