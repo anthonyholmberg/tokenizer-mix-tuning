@@ -307,6 +307,18 @@ def main():
             for k in shares:
                 if k != "en":
                     shares[k] *= (1.0 - args.en_floor) / rest
+    # starting shares that leave English below its floor (e.g. new-language shares taken from a run on a
+    # base with more English): scale the new languages down to fit; the loop then moves share between them
+    rest = sum(v for k, v in shares.items() if k != "en")
+    if rest > 1.0 - args.en_floor + 1e-9:
+        room = 1.0 - args.en_floor - sum(v for k, v in shares.items() if k not in new and k != "en")
+        cur = sum(shares[k] for k in new)
+        if room <= 0:
+            raise SystemExit(f"the EU base alone leaves English below its {args.en_floor:.0%} floor")
+        for k in new:
+            shares[k] *= room / cur
+        log(f"start shares of the new languages scaled by {room / cur:.3f} to keep English at its "
+            f"{args.en_floor:.0%} floor ({cur:.1%} -> {room:.1%} of the text)")
     base_eu = {k: fixed[k] for k in eu_langs}
     rows, best_iter = [], None
     stop, out_of_text = "max_iters", []

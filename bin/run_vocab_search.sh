@@ -88,7 +88,8 @@ prev=$INIT_FROM
 run_size() {  # vocab -> sets conv, stop, out
   local V=$1
   out=$(run_dir "$V")
-  if [ -f "$out/result.json" ]; then
+  # a size that stopped before its first round (rounds 0) is not a result: run it again
+  if [ -f "$out/result.json" ] && [ "$(field "$out/result.json" rounds)" != 0 ]; then
     echo "$(ts) $V: already done ($out)"
   else
     local init=() tj=() eul=() es=()
@@ -108,9 +109,10 @@ run_size() {  # vocab -> sets conv, stop, out
       "${file_args[@]}" "${tj[@]}" "${fl[@]}" "${init[@]}" $EXTRA_TUNE \
       || echo "$(ts) vocab $V: tuning ended with an error"
   fi
-  if [ ! -f "$out/result.json" ]; then conv=""; stop="error"; return; fi
+  if [ ! -f "$out/result.json" ]; then conv=""; stop="error"; rounds=""; return; fi
   conv=$(field "$out/result.json" converged)
   stop=$(field "$out/result.json" stop)
+  rounds=$(field "$out/result.json" rounds)
   local en; en=$(field "$out/result.json" last en_share)
   printf "%s\t%s\t%s\t%s\t%s\t%s\n" "$V" "$conv" "$stop" "$(field "$out/result.json" rounds)" "$en" "$out" >> "$summary"
   echo "$(ts) vocab $V: converged=$conv stop=$stop English share $en"
@@ -132,6 +134,10 @@ if [ "$conv" = "True" ]; then
   done
 else
   while :; do
+    if [ "$rounds" = 0 ]; then   # stopped before training anything: the vocabulary size is not the problem
+      echo "$(ts) stopped before the first round ($stop); a bigger vocabulary will not help, see $out/summary.md and the log"
+      break
+    fi
     case "$stop" in
       en_floor|en_tol|max_iters) ;;   # a bigger vocabulary may help
       stuck) echo "$(ts) shares stuck (out of text: $(field "$out/result.json" out_of_text)): more data needed, not more vocab"; break ;;
