@@ -63,7 +63,7 @@ DOMAIN_NAMES = {"code:Python": "Code (Python)", "math:math_gsm": "Math (MATH + G
                 "chat:chatml_multi": "Chat (ChatML)", "pdf:en": "PDF English", "pdf:de": "PDF German",
                 "pdf:fr": "PDF French", "pdf:es": "PDF Spanish", "pdf:it": "PDF Italian"}
 SET_LABEL = {"flores200": "FLORES-200 (v2 suite, 200 sentences)", "floresplus": "FLORES+ devtest+dev",
-             "heldout": "Held-out Prelude training text", "wikipedia": "Wikipedia (repo, 200 sentences)"}
+             "heldout": "Held-out training text", "wikipedia": "Wikipedia (repo, 200 sentences)"}
 
 
 def fert(sp, special, texts):

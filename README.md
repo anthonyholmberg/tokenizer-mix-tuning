@@ -73,6 +73,11 @@ python <repo>/scripts/build_flag_mix.py --out-dir runs/flag_20gb/data --total-gb
 python <repo>/scripts/build_flag_mix.py --out-dir runs/flag_20gb/data --total-gb 20 --weights flag,v2 --cm-extra 1.5
 ```
 
+`--weights` also takes `tA`: flag's English / code / math / EU split, with the EU share divided in
+proportion to (flag share)^A, from equal (`t0`) to proportional (`t1` = `flag`). `--reuse` writes new
+mixes from the text already downloaded, and `--extra-part ka=FILE --assume-share ka=0.001` adds a language
+flag lacks (Georgian). `experiments/2026-12-22_flag_temperature.sh` runs that sweep.
+
 `--total-gb` is the corpus size per tuning round (6 GB gave almost the same shares as 20 GB).
 `--eu-extra` (default 2.5) and `--cm-extra` collect more text than the base share, so the loop can raise
 a language's share. The release file list with sizes is `scripts/resources/baby_release_files.json`.
