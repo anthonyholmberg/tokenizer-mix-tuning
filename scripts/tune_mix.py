@@ -337,7 +337,7 @@ def main():
         corpus = out / "corpus.txt"
         log(f"{name}: building corpus (en {shares['en']:.3f}; " +
             ", ".join(f"{k} {shares[k]:.4f}" for k in new) + ")")
-        written = build_corpus(sources, budgets, corpus)
+        build_corpus(sources, budgets, corpus)
         mdir = out / "models" / name
         log(f"{name}: training vocab {args.vocab}")
         with open(out / "logs" / f"{name}.log", "w") as lf:

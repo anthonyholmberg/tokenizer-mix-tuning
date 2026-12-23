@@ -14,6 +14,9 @@ from pathlib import Path
 
 
 def main():
+    if "-h" in sys.argv or "--help" in sys.argv:
+        print(__doc__)
+        return
     args = [a for a in sys.argv[1:] if not a.startswith("--")]
     any_round = "--any" in sys.argv
     if not args:

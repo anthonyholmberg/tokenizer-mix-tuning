@@ -10,21 +10,21 @@ Writes scripts/resources/flag/:
   release_files.json   every release .jsonl.zst with its size (flag/manifest.json)
   SOURCE.txt           commit of the checkout these came from
 """
+import argparse
 import csv
 import json
 import re
 import shutil
 import subprocess
-import sys
 from pathlib import Path
 
 LANG = re.compile(r"([a-z]{3}_[A-Z][a-z]{3})")
 
 
 def main():
-    if len(sys.argv) != 2:
-        raise SystemExit(__doc__)
-    repo = Path(sys.argv[1])
+    ap = argparse.ArgumentParser(description=__doc__, formatter_class=argparse.RawDescriptionHelpFormatter)
+    ap.add_argument("checkout", help="local clone of OpenEuroLLM/training-data-collection")
+    repo = Path(ap.parse_args().checkout)
     flag = repo / "flag"
     out = Path(__file__).resolve().parent.parent / "scripts" / "resources" / "flag"
     out.mkdir(parents=True, exist_ok=True)
